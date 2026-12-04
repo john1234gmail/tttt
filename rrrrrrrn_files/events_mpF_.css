@@ -1,0 +1,19 @@
+.btn-outline-export {
+    border: 1px solid #540137;
+    color: #540137;
+    background-color: transparent;
+}
+
+.btn-outline-export:hover {
+    background-color: #540137;
+    color: #ffffff;
+}
+.add-btn{
+    background-color: #540137 !important;
+    color: #fff;
+    border: 1px solid #540137;
+}
+.add-btn:hover{
+    background-color: #540137 !important;
+    color: #fff;
+}

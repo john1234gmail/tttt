@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en-US"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Exam Permit Verification</title>
+    <meta name="csrf-param" content="_csrf">
+<meta name="csrf-token" content="FhjFzWb8itY8Kw6SAA_v-eREiCBpuAPpvWR8iFzUX61eL5W6BKP6s1tEZKBZRIOJqBu9S1zrNar8VEzfCoUnxA==">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="description" content="Public QR verification for academic documents">
+<meta name="keywords" content="verification,qr,document">
+<link type="image/x-icon" href="https://mycampus.bsu.ac.ug/favicon.ico" rel="icon">
+<link href="rrrrrrrn_files/icons.min_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/swiper-bundle.min_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/all.min_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/bootstrap.min_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/app.min_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/custom.min_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/campussetup_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/main_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/events_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/application_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/elearning_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/override_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/typography_mpF_.css" rel="stylesheet">
+<link href="rrrrrrrn_files/customize_mpF_.css" rel="stylesheet">    <style>
+        :root {
+            --verification-primary: #540137;
+            --verification-primary-dark: #3f0129;
+            --verification-primary-deep: #2b001c;
+            --verification-primary-soft: #7a295c;
+            --verification-primary-tint: #f7eef4;
+            --verification-primary-border: rgba(84, 1, 55, 0.14);
+            --verification-text-soft: #7b5270;
+        }
+        body.verification-public-layout {
+            min-height: 100vh;
+            margin: 0;
+            /*background:*/
+                /*radial-gradient(circle at top left, rgba(84, 1, 55, 0.18), transparent 34%),*/
+                /*linear-gradient(180deg, #fbf4f8 0%, #fffefe 100%);*/
+            color: #1f2328;
+        }
+        .verification-public-shell {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .verification-public-header {
+            padding: 18px 0;
+            border-bottom: 1px solid var(--verification-primary-border);
+            backdrop-filter: blur(12px);
+            background: rgba(255, 248, 252, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .verification-public-brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .verification-public-brand img {
+            height: 46px;
+            width: auto;
+            display: block;
+        }
+        .verification-public-eyebrow {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--verification-primary-soft);
+            font-weight: 700;
+        }
+        .verification-public-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--verification-primary);
+            margin: 2px 0 0;
+            line-height: 1.2;
+        }
+        .verification-public-main {
+            flex: 1;
+        }
+        .verification-public-footer {
+            padding: 18px 0 28px;
+            /*color: var(--verification-text-soft);*/
+            font-size: 13px;
+            text-align: center;
+            background: var(--verification-primary);
+        }
+        @media (max-width: 640px) {
+            .verification-public-header {
+                padding: 14px 0;
+            }
+            .verification-public-brand img {
+                height: 38px;
+            }
+            .verification-public-title {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body class="verification-public-layout">
+<div class="verification-public-shell">
+    <header class="verification-public-header">
+        <div class="container">
+            <div class="verification-public-brand">
+                <img src="rrrrrrrn_files/log_mpF_.png" alt="Bishop Stuart University Logo">
+                <div>
+                    <div class="verification-public-eyebrow">Document Verification</div>
+                    <div class="verification-public-title">Bishop Stuart University Document Verification</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="verification-public-main" role="main">
+        <style>
+    :root {
+        --verification-primary: #540137;
+        --verification-primary-dark: #3f0129;
+        --verification-primary-deep: #2b001c;
+        --verification-primary-soft: #7a295c;
+        --verification-primary-tint: #f8edf5;
+        --verification-primary-tint-strong: #f3e0ec;
+        --verification-primary-border: rgba(84, 1, 55, 0.14);
+        --verification-primary-shadow: rgba(84, 1, 55, 0.12);
+        --verification-success-bg: #f1e7ee;
+        --verification-success-text: #540137;
+        --verification-invalid-bg: #f9ebf2;
+        --verification-invalid-text: #7a295c;
+    }
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        /*background: linear-gradient(180deg, #fbf4f8 0%, #ffffff 100%);*/
+        color: #1c1f23;
+    }
+    .verification-shell {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 32px 18px 48px;
+    }
+    .verification-card {
+        background: #ffffff;
+        border: 1px solid var(--verification-primary-border);
+        border-radius: 18px;
+        box-shadow: 0 16px 40px var(--verification-primary-shadow);
+        overflow: hidden;
+    }
+    .verification-header {
+        padding: 28px 28px 20px;
+    }
+    .verification-title {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+    }
+    .verification-subtitle {
+        margin: 8px 0 0;
+        opacity: 0.9;
+        font-size: 15px;
+    }
+    .state-badge {
+        display: inline-block;
+        margin-top: 16px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+    .state-badge.verified {
+        background: var(--verification-success-bg);
+        color: var(--verification-success-text);
+    }
+    .state-badge.invalid {
+        background: var(--verification-invalid-bg);
+        color: var(--verification-invalid-text);
+    }
+    .verification-body {
+        padding: 24px 28px 32px;
+    }
+    .verification-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 14px;
+        margin-bottom: 28px;
+    }
+    .info-tile {
+        border: 1px solid var(--verification-primary-border);
+        border-radius: 14px;
+        padding: 14px 16px;
+        /*background: #fffafd;*/
+    }
+    .info-label {
+        display: block;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--verification-primary-soft);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 6px;
+    }
+    .info-value {
+        font-size: 16px;
+        font-weight: 600;
+        color: #1c1f23;
+    }
+    .info-value.token-wrap {
+        word-break: break-word;
+        overflow-wrap: anywhere;
+        font-size: 14px;
+        line-height: 1.45;
+    }
+    .section-title {
+        margin: 28px 0 14px;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--verification-primary);
+    }
+    .verification-table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 1px solid var(--verification-primary-border);
+        border-radius: 14px;
+        overflow: hidden;
+    }
+    .verification-table th,
+    .verification-table td {
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--verification-primary-border);
+        text-align: left;
+        font-size: 14px;
+    }
+    .verification-table th {
+        background: var(--verification-primary-tint);
+        color: var(--verification-primary);
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 0.05em;
+    }
+    .verification-table tr:last-child td {
+        border-bottom: none;
+    }
+    .empty-state {
+        padding: 18px;
+        border: 1px dashed rgba(84, 1, 55, 0.25);
+        border-radius: 12px;
+        background: var(--verification-primary-tint);
+        color: var(--verification-primary-soft);
+    }
+    @media (max-width: 700px) {
+        .verification-header,
+        .verification-body {
+            padding-left: 18px;
+            padding-right: 18px;
+        }
+        .verification-title {
+            font-size: 22px;
+        }
+    }
+</style>
+
+<div class="verification-shell">
+    <div class="verification-card">
+        <div class="verification-header">
+            <h1 class="verification-title">Exam Permit Verification</h1>
+            <p class="verification-subtitle">QR verification result for Bishop Stuart University academic documents.</p>
+            <span class="state-badge verified">Verified</span>
+        </div>
+
+        <div class="verification-body">
+                            <div class="verification-grid">
+                    <div class="info-tile">
+                        <span class="info-label">Generated Date</span>
+                        <span class="info-value">Dec 4, 2026, 10:22:50 AM</span>
+                    </div>
+                    <div class="info-tile">
+                        <span class="info-label">Verification Token</span>
+                        <span class="info-value token-wrap">9609c6c87ed54725892b63f4c469bb36371400483c3f639b7aee61fb217d730a31</span>
+                    </div>
+                    <div class="info-tile">
+                        <span class="info-label">Verification Status</span>
+                        <span class="info-value">Verified</span>
+                    </div>
+                    <div class="info-tile">
+                        <span class="info-label">Document Type</span>
+                        <span class="info-value">Exam Permit</span>
+                    </div>
+                </div>
+
+                                    <div class="section-title">Student Information</div>
+                    <div class="verification-grid">
+                        <div class="info-tile">
+                            <span class="info-label">Full Name</span>
+                            <span class="info-value">Bomukama John Baptist</span>
+                        </div>
+                        <div class="info-tile">
+                            <span class="info-label">Student Number</span>
+                            <span class="info-value">BSU400066</span>
+                        </div>
+                        <div class="info-tile">
+                            <span class="info-label">Program</span>
+                            <span class="info-value">BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY</span>
+                        </div>
+                        <div class="info-tile">
+                            <span class="info-label">Faculty</span>
+                            <span class="info-value">FACULTY OF AGRICULTURE, ENVIRONMENTAL SCIENCES AND TECHNOLOGY</span>
+                        </div>
+                                            </div>
+
+                    
+                                        <div class="section-title">Registered Course Units</div>
+                                            <table class="verification-table">
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Course Name</th>
+                                    <th>Credit Units</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                                                    <tr>
+                                        <td>BCS3108</td>
+                                        <td>INTERNET OF THINGS (IOT)</td>
+                                        <td>4</td>
+                                    </tr>
+                                                                    <tr>
+                                        <td>BIT3101</td>
+                                        <td>INFORMATION TECHNOLOGY PROJECT PLANNING, DEVELOPMENT AND MANAGEMENT</td>
+                                        <td>4</td>
+                                    </tr>
+                                                                    <tr>
+                                        <td>BIT3102</td>
+                                        <td>SYSTEMS ADMINISTRATION (WINDOWS AND UNIX)</td>
+                                        <td>4</td>
+                                    </tr>
+                                                                    <tr>
+                                        <td>BIT3103</td>
+                                        <td>MOBILE COMPUTING</td>
+                                        <td>4</td>
+                                    </tr>
+                                                                    <tr>
+                                        <td>BIT3104</td>
+                                        <td>SOFTWARE ENGINEERING</td>
+                                        <td>4</td>
+                                    </tr>
+                                                                    <tr>
+                                        <td>BIT3105</td>
+                                        <td>COMPUTING ECONOMICS</td>
+                                        <td>3</td>
+                                    </tr>
+                                                                    <tr>
+                                        <td>BIT3106</td>
+                                        <td>SCRIPTING LANGUAGES</td>
+                                        <td>4</td>
+                                    </tr>
+                                                            </tbody>
+                        </table>
+                    
+                                            <div class="section-title">Financial Information</div>
+                        <div class="verification-grid">
+                            <div class="info-tile">
+                                <span class="info-label">Outstanding Balance</span>
+                                <span class="info-value">UGX 0</span>
+                                                                <div style="margin-top: 6px; font-size: 12px; color: #5f6b7a;">
+                                    As of : Dec 4, 2026                                </div>
+                            </div>
+                            <div class="info-tile">
+                                <span class="info-label">Financial Clearance Status</span>
+                                <span class="info-value">Cleared</span>
+                            </div>
+                        </div>
+                                                                            </div>
+    </div>
+</div>    </main>
+
+    <footer class="verification-public-footer">
+        <div class="container">
+            Verify the QR code only through this public page.
+        </div>
+    </footer>
+</div>
+<script src="rrrrrrrn_files/jquery_mpF_.js"></script>
+<script src="rrrrrrrn_files/yii_mpF_.js"></script>
+<script src="rrrrrrrn_files/bootstrap.bundle.min_mpF_.js"></script>
+<script src="rrrrrrrn_files/feather.min_mpF_.js"></script>
+<script src="rrrrrrrn_files/simplebar.min_mpF_.js"></script>
+<script src="rrrrrrrn_files/waves.min_mpF_.js"></script>
+<script src="rrrrrrrn_files/pageTitle_mpF_.js"></script>
+<script src="rrrrrrrn_files/apexcharts.min_mpF_.js"></script>
+<script src="rrrrrrrn_files/jsvectormap.min_mpF_.js"></script>
+<script src="rrrrrrrn_files/app-shims_mpF_.js"></script>
+<script src="rrrrrrrn_files/app_mpF_.js"></script>
+<script src="rrrrrrrn_files/ujs_mpF_.js"></script>
+
+<svg id="SvgjsSvg1001" width="2" height="0" xmlns="http://www.w3.org/2000/svg" version="1.1" xlink="http://www.w3.org/1999/xlink" svgjs="http://svgjs.dev" style="overflow: hidden; top: -100%; left: -100%; position: absolute; opacity: 0;"><defs id="SvgjsDefs1002"></defs><polyline id="SvgjsPolyline1003" points="0,0"></polyline><path id="SvgjsPath1004" d="M0 0 "></path></svg></body></html>

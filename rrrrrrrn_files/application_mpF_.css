@@ -1,0 +1,2650 @@
+fieldset.fieldset-fieldset {
+    border: solid 1px #DDD !important;
+    padding: 0px 10px 10px 10px;
+    border-radius: 5px;
+    /* border-bottom: none; */
+}
+
+legend.fieldset-legend {
+    width: auto !important;
+    font-size: 14px;
+    float: none;
+}
+
+.application h6 {
+    color: gray;
+}
+
+legend.choice {
+    font-weight: 500;
+}
+
+#read-only-field {
+    background-color: rgba(231, 230, 230, 0.712);
+    cursor: not-allowed;
+}
+
+
+.active-card {
+    /* background-color: #540137 !important; */
+    /* color: #fff !important; */
+    color: #540137 !important;
+
+}
+
+.app-menus {
+    margin: 4px;
+    padding-top: 2px !important;
+    padding-left: 10px !important;
+    cursor: pointer;
+    min-height: 30px;
+    /* text-align: left; */
+    color: #646262;
+    font-weight: 500;
+    border: none;
+    box-shadow: none !important;
+}
+
+.app-menu-items {
+    display: flex;
+    flex-direction: row;
+    /* border: 2px solid orange; */
+    /* justify-content: space-evenly; */
+}
+
+.application-menu {
+    margin-top: 10px;
+    border-right: 1px solid gray;
+}
+
+.app-menu-info {
+    margin-left: 10px;
+}
+
+.form-buttons {
+    justify-items: end;
+    padding: 0 !important;
+}
+
+.select-campus {
+    padding-top: 50px;
+}
+
+.form-buttons-previous-next {
+    /* border: 2px solid red; */
+    display: flex;
+    /* justify-content: end; */
+    justify-content: space-between;
+}
+
+
+.application-form-icons-completed {
+    color: rgb(56, 92, 3);
+    font-size: 15px;
+}
+
+.application-form-icons-pending {
+    color: rgb(116, 77, 5);
+    font-size: 15px;
+
+}
+
+.app-summary-headings th {
+    font-weight: 600;
+}
+
+.summary-title {
+    font-size: 20px;
+    color: #000;
+}
+
+.card-footer {
+    background-color: rgb(233, 233, 243);
+    justify-content: space-between;
+
+}
+
+.custom-icon {
+    color: #540137;
+}
+
+.index-description {
+    font-size: 20px;
+}
+
+.notification-description {
+    background-color: #fff3cd;
+    border: 1px solid rgb(248, 212, 93) !important;
+    border-radius: 10px;
+}
+
+.application-notification-modern {
+    padding: 1rem 1.25rem;
+}
+
+.application-notification-modern .d-flex {
+    align-items: center;
+}
+
+.application-notification-modern .application-notification-icon-wrap {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    flex-shrink: 0;
+    background: rgba(245, 158, 11, 0.2);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b45309;
+    font-size: 1.25rem;
+}
+
+.application-notification-modern .application-notification-content {
+    min-width: 0;
+}
+
+.application-notification-modern .app-warning-text {
+    padding: 0;
+    line-height: 1.5;
+}
+
+/* Notification alignment: full width within column */
+.application-notification-wrap {
+    width: 100%;
+}
+
+.app-apply-now {
+    display: flex;
+    flex-direction: row;
+}
+
+.dates-specified {
+    justify-content: space-between;
+}
+
+.deadline-count {
+    color: red;
+}
+
+.runtime-date {
+    font-weight: bold;
+}
+
+.nav-tabs .app-tabs.active {
+    color: #540137 !important;
+    border-bottom: 4px solid #540137;
+    background-color: #fff !important;
+    border-top: none;
+    border-left: none;
+    border-radius: 0;
+    border-right: none;
+    font-size: 20px;
+
+}
+
+.nav-tabs .app-tabs {
+    /* color: #000 !important; */
+    font-weight: 400px;
+    /* color: rgb(99, 98, 98) !important; */
+    color: #4B657A !important;
+}
+
+.app-tabs {
+    font-size: 18px !important;
+    text-transform: uppercase;
+}
+
+.nav-tabs .app-tabs:hover {
+    background-color: rgba(233, 232, 232, 0.39) !important;
+    border-bottom: 3px solid #e7dbe3;
+
+}
+
+.badge-count {
+    display: inline-block;
+    padding: 0.1em 0.4em;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #540137;
+    background-color: hsla(321, 98%, 17%, 0.219);
+    border-radius: 50%;
+    text-align: center;
+    min-width: 30px;
+}
+
+.badge-count-menu {
+    display: inline-block;
+    padding: 0.3em 0.3em;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #540137;
+    background-color: hsla(321, 98%, 17%, 0.219);
+    border-radius: 50%;
+    text-align: center;
+    min-width: 30px;
+}
+
+.app-warning-text {
+    color: gray !important;
+}
+
+.application-form-menu {
+    padding-left: 10px !important;
+}
+
+.badge-menu {
+    color: #8d8c8c;
+    display: inline-block;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background-color: hsla(330, 3%, 69%, 0.219);
+    border-radius: 50%;
+    text-align: center;
+    min-width: 45px;
+    height: 45px;
+    line-height: 45px;
+    padding: 0;
+    width: 45px;
+}
+
+.badge-menu-active {
+    background-color: hsla(321, 98%, 17%, 0.219);
+    color: #540137 !important;
+
+}
+
+.bold-text {
+    /* color: #000 !important; */
+    font-weight: bolder;
+}
+
+.badge-complete {
+    background-color: #b1f0af;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    min-width: 45px;
+    height: 45px;
+    line-height: 45px;
+    padding: 0;
+    width: 45px;
+    display: inline-block;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+#add-choices .offcanvas {
+    width: 50% !important;
+    max-width: 50% !important;
+}
+
+.icon-choices {
+
+    max-width: 15em;
+    height: 15em;
+
+}
+
+.choice-icon-row {
+
+    justify-content: center;
+
+}
+
+.faint-class {
+    color: #bbb7b7;
+    font-weight: bold;
+}
+
+.full-opacity-class {
+    font-size: 28px;
+    font-weight: bolder;
+}
+
+.choice-button-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+
+.choice-edit {
+    color: #000;
+}
+
+.choices-cards {
+    background-color: #F1F1F1;
+    border: 1px solid #d8d5d5 !important;
+    border-radius: 13px;
+}
+
+.choice-actions {
+    justify-content: end;
+
+}
+
+.choice-program {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.app-receieved {
+    background-color: #D9EED1 !important;
+    color: #61A249;
+}
+.app-submitted {
+    background-color: green !important;
+}
+.app-withdrawn {
+    background-color: #f4edef !important;
+    color: #540137;
+}
+.app-receieved:hover {
+    color: #61A249;
+}
+.app-withdrawn:hover {
+    color: #540137;
+}
+.p-my-application {
+    font-size: 28px;
+}
+.withdrawn-applications{
+    font-size: 20px;
+    color: #540137;
+}
+.app-table-headers {
+    color: #4B657A;
+}
+
+.app-table-headers:hover {
+    color: #4B657A;
+}
+
+.profilepic {
+
+    height: 120px !important;
+    width: 120px !important;
+}
+
+#profilepic {
+    height: 100%;
+    width: 100%;
+}
+
+.profile-picture {
+    display: flex;
+    flex-direction: row;
+}
+
+.applicant {
+    color: rgb(177, 173, 173);
+}
+
+.applicant-name {
+    margin-left: 10px;
+    margin-top: auto;
+}
+
+.information-header {
+    border: 1px solid grey;
+    border-radius: 5px;
+    margin-top: 12px;
+}
+
+.content-headers {
+    color:#4b657a;
+}
+
+.content-description {
+    font-weight: bold;
+}
+
+
+
+
+@media screen and (max-width: 575px) {
+
+    .index-description{
+        font-size: 13px !important;
+    }
+    .nav-tabs .app-tabs.active{
+        font-size: 12px !important;
+    }
+    .badge-count{
+        min-width: 12px !important;
+        /*height: 13px;*/
+        flex-shrink: 0 !important;
+        flex-grow: 0 !important;
+        padding: .2em !important;
+        background: none !important;
+        font-size: 10px !important;
+    }
+
+}
+
+/* ========================================
+   Application Portal - Schemes/Intakes
+   ======================================== */
+.application-schemes-page-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 1.5rem;
+}
+.application-schemes-page-header .application-schemes-page-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+}
+.application-schemes-page-header h3 {
+    margin: 0;
+    font-weight: 600;
+    color: #1a1a2e;
+    font-size: 1.5rem;
+}
+.application-schemes-empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(180deg, #f8f9fc 0%, #fff 100%);
+    border-radius: 16px;
+    border: 2px dashed #e2e8f0;
+}
+.application-schemes-empty-state .application-schemes-empty-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.application-schemes-card {
+    width: 100%;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.application-schemes-card:hover {
+    box-shadow: 0 4px 20px rgba(84, 1, 55, 0.08);
+    border-color: rgba(84, 1, 55, 0.2);
+}
+.application-schemes-card .application-schemes-card-body {
+    padding: 1.25rem 1.5rem;
+}
+.application-schemes-card .application-schemes-icon {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, rgba(84, 1, 55, 0.08) 0%, rgba(84, 1, 55, 0.15) 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #540137;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+.application-schemes-card .application-schemes-info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+.application-schemes-card .application-schemes-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-top: 0.25rem;
+}
+.application-schemes-card .application-schemes-meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+.application-schemes-card .application-schemes-meta-item i {
+    color: #540137;
+    opacity: 0.8;
+    font-size: 0.85rem;
+}
+.application-schemes-card .application-schemes-dates-row {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+    padding: 1rem 0;
+    border-top: 1px solid #f1f5f9;
+}
+.application-schemes-card .application-schemes-date-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.application-schemes-card .application-schemes-date-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #94a3b8;
+}
+.application-schemes-card .application-schemes-date-value {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #334155;
+}
+.application-schemes-card .application-schemes-deadline-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.35rem 0.75rem;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+}
+.application-schemes-card .application-schemes-deadline-badge.application-schemes-deadline-warning {
+    background: #fef3c7;
+    color: #b45309;
+}
+.application-schemes-card .application-schemes-deadline-badge.application-schemes-deadline-danger {
+    background: #fee2e2;
+    color: #dc2626;
+}
+.application-schemes-card .application-schemes-deadline-badge.application-schemes-deadline-info {
+    background: #dbeafe;
+    color: #2563eb;
+}
+.application-schemes-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+    border-top: 1px solid #e2e8f0;
+}
+.application-schemes-card-footer .application-schemes-fee-amount {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: #334155;
+    font-size: 0.95rem;
+}
+.application-schemes-card-footer .application-schemes-fee-amount i {
+    color: #16a34a;
+}
+.nav-tabs .app-tabs .application-schemes-tab-icon {
+    margin-right: 6px;
+    opacity: 0.8;
+}
+.application-main-row {
+    background: #fff;
+    width: 100%;
+    padding-top: 0.4em;
+}
+@media screen and (max-width: 575px) {
+    .application-schemes-card {
+        width: 100% !important;
+    }
+    .application-main-row .card {
+        box-shadow: none !important;
+    }
+    .application-main-row {
+        overflow: hidden;
+        font-size: 11px;
+    }
+    .application-main-row .section_apply > * {
+        font-size: 11px !important;
+    }
+    .application-schemes-card .application-schemes-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 1.2rem;
+    }
+    .application-schemes-card .application-schemes-dates-row {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Intake Programs
+   ======================================== */
+.application-intake-programs-header {
+    background: #fff;
+}
+.application-intake-programs-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+}
+.application-intake-programs-title {
+    font-weight: 600;
+    color: #1a1a2e;
+    font-size: 1.35rem;
+}
+.application-intake-programs-subtitle {
+    font-size: 0.875rem;
+}
+.application-intake-programs-subtitle i {
+    color: #540137;
+    opacity: 0.8;
+}
+.application-intake-programs-list thead th {
+    font-weight: 600;
+    color: #540137;
+}
+.application-intake-programs-list thead th i {
+    opacity: 0.85;
+}
+.application-intake-programs-col-index {
+    width: 3rem;
+}
+
+/* ========================================
+   Application Portal - Choose Qualification
+   ======================================== */
+.application-method {
+    width: 100%;
+    max-width: 100%;
+    padding: 1rem 0;
+    margin: 0;
+}
+.application-method-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 0 0 1rem 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-method-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+}
+.application-method-header-text {
+    flex: 1;
+    min-width: 0;
+}
+.application-method-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+    line-height: 1.3;
+}
+.application-method-title strong {
+    color: #540137;
+}
+.application-method-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-method-body {
+    width: 100%;
+}
+.application-method-checklist {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    gap: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+.application-method-checklist .mb-3 {
+    margin-bottom: 0 !important;
+}
+.application-method-checklist .form-check {
+    padding: 1rem 1.25rem;
+    margin: 0;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.application-method-checklist .form-check:hover {
+    border-color: rgba(84, 1, 55, 0.3);
+    box-shadow: 0 1px 4px rgba(84, 1, 55, 0.06);
+}
+.application-method-checklist .form-check-label,
+.application-method-checklist .application-method-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    flex: 1;
+}
+.application-method-checklist .form-check-label i,
+.application-method-checklist .application-method-option i {
+    width: 24px;
+    min-width: 24px;
+    flex-shrink: 0;
+    color: #540137;
+    opacity: 0.9;
+}
+.application-method-checklist.checkbox-required {
+    border-color: #dc2626;
+    background: #fef2f2;
+}
+.application-method-error {
+    grid-column: 1 / -1;
+    color: #dc2626;
+    margin-top: 8px;
+    font-size: 0.9rem;
+    display: none;
+}
+.application-method-submit {
+    grid-column: 1 / -1;
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+}
+
+/* Responsive: tablets and below */
+@media (max-width: 991.98px) {
+    .application-method-checklist {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+        gap: 0.75rem;
+        padding: 1rem;
+    }
+}
+
+/* Responsive: mobile */
+@media (max-width: 575.98px) {
+    .application-method {
+        padding: 0.75rem 0;
+    }
+    .application-method-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 0.75rem;
+        margin-bottom: 1.25rem;
+    }
+    .application-method-page-icon {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        font-size: 1.25rem;
+    }
+    .application-method-title {
+        font-size: 1.1rem;
+    }
+    .application-method-subtitle {
+        font-size: 0.85rem;
+    }
+    .application-method-checklist {
+        grid-template-columns: 1fr;
+        gap: 0.625rem;
+        padding: 0.875rem;
+    }
+    .application-method-checklist .form-check {
+        padding: 0.875rem 1rem;
+        min-height: 48px;
+    }
+    .application-method-checklist .form-check-label,
+    .application-method-checklist .application-method-option {
+        font-size: 0.9rem;
+    }
+    .application-method-submit .btn {
+        width: 100%;
+    }
+}
+
+/* ========================================
+   Application Portal - Bio Data / Personal Information
+   ======================================== */
+.application-bio-data {
+    width: 100%;
+    max-width: 100%;
+    padding: 1rem;
+    background: #fff;
+}
+.application-bio-data-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-bio-data-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+}
+.application-bio-data-header-text {
+    flex: 1;
+    min-width: 0;
+}
+.application-bio-data-title {
+    font-weight: 600;
+    font-size: 1.35rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-bio-data-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-bio-data-form {
+    margin-top: 0;
+}
+.application-bio-data-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+    background: #fafbfc;
+}
+.application-bio-data-fieldset .fieldset-legend,
+.application-bio-data-legend {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #540137;
+    padding: 0 0.5rem;
+}
+.application-bio-data-legend i {
+    opacity: 0.9;
+}
+.application-bio-data-submit {
+    padding-top: 0.5rem;
+}
+
+@media (max-width: 767.98px) {
+    .application-bio-data-header {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+    .application-bio-data-title {
+        font-size: 1.2rem;
+    }
+    .application-bio-data-fieldset {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .application-bio-data-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .application-bio-data-page-icon {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        font-size: 1.25rem;
+    }
+    .application-bio-data-title {
+        font-size: 1.1rem;
+    }
+    .application-bio-data-submit .btn {
+        width: 100%;
+    }
+}
+
+/* ========================================
+   Application Portal - Guardian Information
+   ======================================== */
+.application-guardian {
+    width: 100%;
+    max-width: 100%;
+    padding: 1rem;
+    background: #fff;
+}
+.application-guardian-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-guardian-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+}
+.application-guardian-header-text {
+    flex: 1;
+    min-width: 0;
+}
+.application-guardian-title {
+    font-weight: 600;
+    font-size: 1.35rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-guardian-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-guardian-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+    background: #fafbfc;
+}
+.application-guardian-legend {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #540137;
+}
+.application-guardian-legend i {
+    opacity: 0.9;
+}
+.application-guardian-row {
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+.application-guardian-submit {
+    padding-top: 0.5rem;
+}
+
+@media (max-width: 767.98px) {
+    .application-guardian-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .application-guardian-title {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .application-guardian-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .application-guardian-page-icon {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        font-size: 1.25rem;
+    }
+    .application-guardian-title {
+        font-size: 1.1rem;
+    }
+    .application-guardian-submit .btn {
+        width: 100%;
+    }
+}
+
+/* ========================================
+   Application Portal - Program Choices
+   ======================================== */
+.application-program-choices {
+    width: 100%;
+    max-width: 100%;
+    padding: 1rem;
+    background: #fff;
+}
+.application-program-choices-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-program-choices-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+}
+.application-program-choices-header-text {
+    flex: 1;
+    min-width: 0;
+}
+.application-program-choices-title {
+    font-weight: 600;
+    font-size: 1.35rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-program-choices-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-program-choices-empty {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(180deg, #f8f9fc 0%, #fff 100%);
+    border-radius: 12px;
+    border: 2px dashed #e2e8f0;
+}
+.application-program-choices-empty-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 1rem;
+    background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    font-size: 2rem;
+}
+.application-program-choices-empty-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #334155;
+    margin: 0 0 0.25rem 0;
+}
+.application-program-choices-empty-hint {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-program-choices-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.application-program-choice-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.application-program-choice-card:hover {
+    border-color: rgba(84, 1, 55, 0.2);
+    box-shadow: 0 2px 8px rgba(84, 1, 55, 0.06);
+}
+.application-program-choice-badge {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    color: #fff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+.application-program-choice-content {
+    flex: 1;
+    min-width: 0;
+}
+.application-program-choice-name {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #1a1a2e;
+}
+.application-program-choice-meta {
+    margin-top: 0.35rem;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+.application-program-choice-meta i {
+    color: #540137;
+    opacity: 0.8;
+    margin-right: 0.25rem;
+}
+
+@media (max-width: 767.98px) {
+    .application-program-choices-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .application-program-choices-title {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .application-program-choices-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .application-program-choices-page-icon {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        font-size: 1.25rem;
+    }
+    .application-program-choices-title {
+        font-size: 1.1rem;
+    }
+    .application-program-choices-empty {
+        padding: 2rem 1rem;
+    }
+    .application-program-choices-actions .btn {
+        width: 100%;
+    }
+}
+
+/* ========================================
+   Application Portal - Program Choice Offcanvas
+   ======================================== */
+.application-program-choice-offcanvas {
+    padding: 0;
+}
+.application-program-choice-offcanvas-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-program-choice-offcanvas-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.25rem;
+}
+.application-program-choice-offcanvas-title {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-program-choice-offcanvas-subtitle {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-program-choice-offcanvas-body {
+    margin-bottom: 1rem;
+}
+.application-program-choice-row {
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-program-choice-row .form-control {
+    border-radius: 6px;
+}
+.application-program-choice-offcanvas-footer .btn {
+    padding: 0.5rem 1rem;
+}
+
+/* Ensure Select2 dropdown and search input work inside offcanvas - high z-index */
+#add-choices .select2-container--open,
+#add-more-choices .select2-container--open {
+    z-index: 1100 !important;
+}
+#add-choices .select2-dropdown,
+#add-more-choices .select2-dropdown {
+    z-index: 1100 !important;
+}
+
+/* ========================================
+   Application Portal - O-Level Education Background
+   ======================================== */
+.application-olevel {
+    background: #fff;
+}
+.application-olevel-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-olevel-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-olevel-header-text {
+    flex: 1;
+}
+.application-olevel-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-olevel-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-olevel-form {
+    padding: 0;
+}
+.application-olevel-checkbox-row {
+    padding: 0.5rem 0;
+}
+.application-olevel-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+}
+.application-olevel-checkbox-label .form-check-input {
+    margin-top: 0;
+}
+.application-olevel-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+.application-olevel-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-olevel-legend i {
+    color: #540137;
+}
+.application-olevel-subjects {
+    padding: 1rem 0;
+}
+.application-olevel-subjects-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1a1a2e;
+    margin-bottom: 1rem;
+}
+.application-olevel-subjects-title i {
+    color: #540137;
+}
+.application-olevel-subject-row {
+    padding: 0.75rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+.application-olevel-subject-row .form-control {
+    border-radius: 6px;
+}
+.application-olevel-summary {
+    padding: 1rem 0;
+}
+.application-olevel-summary-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1a1a2e;
+    margin-bottom: 0.75rem;
+}
+.application-olevel-summary-title i {
+    color: #540137;
+}
+.application-olevel-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-olevel-header {
+        flex-direction: column;
+    }
+    .application-olevel-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - A-Level Education Background
+   ======================================== */
+.application-alevel {
+    background: #fff;
+}
+.application-alevel-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-alevel-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-alevel-header-text {
+    flex: 1;
+}
+.application-alevel-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-alevel-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-alevel-form {
+    padding: 0;
+}
+.application-alevel-checkbox-row {
+    padding: 0.5rem 0;
+}
+.application-alevel-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+}
+.application-alevel-checkbox-label .form-check-input {
+    margin-top: 0;
+}
+.application-alevel-qual-section {
+    margin-top: 1rem;
+}
+.application-alevel-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+.application-alevel-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-alevel-legend i {
+    color: #540137;
+}
+.application-alevel-subjects {
+    padding: 1rem 0;
+}
+.application-alevel-subjects-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1a1a2e;
+    margin-bottom: 1rem;
+}
+.application-alevel-subjects-title i {
+    color: #540137;
+}
+.application-alevel-subject-row {
+    padding: 0.75rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+.application-alevel-subject-row .form-control {
+    border-radius: 6px;
+}
+.application-alevel-summary {
+    padding: 1rem 0;
+}
+.application-alevel-summary-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1a1a2e;
+    margin-bottom: 0.75rem;
+}
+.application-alevel-summary-title i {
+    color: #540137;
+}
+.application-alevel-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-alevel-header {
+        flex-direction: column;
+    }
+    .application-alevel-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Other Qualifications & Employment Records
+   ======================================== */
+.application-other-qualifications {
+    background: #fff;
+    width: 100%;
+    max-width: 100%;
+}
+.application-other-qualifications-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-other-qualifications-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-other-qualifications-header-text {
+    flex: 1;
+}
+.application-other-qualifications-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-other-qualifications-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-other-qualifications-form {
+    padding: 0;
+}
+.application-other-qualifications-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-other-qualifications-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-other-qualifications-legend i {
+    color: #540137;
+}
+.application-other-qualifications-radio-group .form-check-inline {
+    margin-right: 1.5rem;
+}
+.application-other-qualifications-row {
+    padding: 0.75rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-other-qualifications-row .form-control {
+    border-radius: 6px;
+}
+.application-other-qualifications-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-other-qualifications-header {
+        flex-direction: column;
+    }
+    .application-other-qualifications-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Attachments
+   ======================================== */
+.application-attachments {
+    background: #fff;
+}
+.application-attachments-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-attachments-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-attachments-header-text {
+    flex: 1;
+}
+.application-attachments-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-attachments-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-attachments-form {
+    padding: 0;
+}
+.application-attachments-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-attachments-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-attachments-legend i {
+    color: #540137;
+}
+.application-attachments-hint {
+    font-size: 0.95rem;
+    color: #64748b;
+}
+.application-attachments-upload-area .form-control {
+    border-radius: 6px;
+}
+.application-attachments-list-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1a1a2e;
+    margin-bottom: 0.75rem;
+}
+.application-attachments-list-title i {
+    color: #540137;
+}
+.application-attachments-item {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+.application-attachments-item:last-child {
+    border-bottom: none;
+}
+.application-attachments-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-attachments-header {
+        flex-direction: column;
+    }
+    .application-attachments-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Higher Education Certificate
+   ======================================== */
+.application-hec {
+    background: #fff;
+}
+.application-hec-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-hec-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-hec-header-text {
+    flex: 1;
+}
+.application-hec-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-hec-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-hec-form {
+    padding: 0;
+}
+.application-hec-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-hec-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-hec-legend i {
+    color: #540137;
+}
+.application-hec-detail-row {
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-hec-detail-row .form-control {
+    border-radius: 6px;
+}
+.application-hec-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-hec-header {
+        flex-direction: column;
+    }
+    .application-hec-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Diploma Details
+   ======================================== */
+.application-diploma {
+    background: #fff;
+}
+.application-diploma-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-diploma-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-diploma-header-text {
+    flex: 1;
+}
+.application-diploma-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-diploma-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-diploma-form {
+    padding: 0;
+}
+.application-diploma-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-diploma-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-diploma-legend i {
+    color: #540137;
+}
+.application-diploma-section {
+    margin-top: 0.5rem;
+}
+.application-diploma-detail-row {
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-diploma-detail-row .form-control {
+    border-radius: 6px;
+}
+.application-diploma-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-diploma-header {
+        flex-direction: column;
+    }
+    .application-diploma-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Mature Age Entry
+   ======================================== */
+.application-mature {
+    background: #fff;
+}
+.application-mature-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-mature-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-mature-header-text {
+    flex: 1;
+}
+.application-mature-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-mature-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-mature-form {
+    padding: 0;
+}
+.application-mature-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-mature-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-mature-legend i {
+    color: #540137;
+}
+.application-mature-section {
+    margin-top: 0.5rem;
+}
+.application-mature-detail-row {
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-mature-detail-row .form-control {
+    border-radius: 6px;
+}
+.application-mature-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-mature-header {
+        flex-direction: column;
+    }
+    .application-mature-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Degree Holder Entry
+   ======================================== */
+.application-degree {
+    background: #fff;
+}
+.application-degree-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-degree-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-degree-header-text {
+    flex: 1;
+}
+.application-degree-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-degree-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-degree-form {
+    padding: 0;
+}
+.application-degree-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-degree-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-degree-legend i {
+    color: #540137;
+}
+.application-degree-section {
+    margin-top: 0.5rem;
+}
+.application-degree-detail-row {
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-degree-detail-row .form-control {
+    border-radius: 6px;
+}
+.application-degree-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-degree-header {
+        flex-direction: column;
+    }
+    .application-degree-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Masters Holder Entry
+   ======================================== */
+.application-masters {
+    background: #fff;
+}
+.application-masters-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-masters-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-masters-header-text {
+    flex: 1;
+}
+.application-masters-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-masters-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-masters-form {
+    padding: 0;
+}
+.application-masters-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-masters-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-masters-legend i {
+    color: #540137;
+}
+.application-masters-section {
+    margin-top: 0.5rem;
+}
+.application-masters-detail-row {
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-masters-detail-row .form-control {
+    border-radius: 6px;
+}
+.application-masters-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-masters-header {
+        flex-direction: column;
+    }
+    .application-masters-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Referee Section
+   ======================================== */
+.application-referees {
+    background: #fff;
+}
+.application-referees-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-referees-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-referees-header-text {
+    flex: 1;
+}
+.application-referees-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-referees-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-referees-form {
+    padding: 0;
+}
+.application-referees-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-referees-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-referees-legend i {
+    color: #540137;
+}
+.application-referees-detail-row {
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-referees-referee-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0 0 0.75rem 0;
+}
+.application-referees-detail-row .form-control {
+    border-radius: 6px;
+}
+.application-referees-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-referees-header {
+        flex-direction: column;
+    }
+    .application-referees-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Concept Paper / Letters
+   ======================================== */
+.application-concept {
+    background: #fff;
+}
+.application-concept-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-concept-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-concept-header-text {
+    flex: 1;
+}
+.application-concept-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-concept-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-concept-form {
+    padding: 0;
+}
+.application-concept-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+.application-concept-legend {
+    font-weight: 600;
+    color: #1a1a2e;
+    padding: 0 0.5rem;
+}
+.application-concept-legend i {
+    color: #540137;
+}
+.application-concept-detail-row {
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.application-concept-detail-row .form-control {
+    border-radius: 6px;
+}
+.application-concept-submit .btn {
+    padding: 0.5rem 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .application-concept-header {
+        flex-direction: column;
+    }
+    .application-concept-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - No Application (Error) Empty State
+   ======================================== */
+.application-error-empty {
+    background: #fff;
+}
+.application-error-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-error-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-error-header-text { flex: 1; }
+.application-error-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-error-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-error-empty-state {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(180deg, #f8f9fc 0%, #fff 100%);
+    border-radius: 16px;
+    border: 2px dashed #e2e8f0;
+}
+.application-error-empty-icon {
+    margin-bottom: 1rem;
+}
+.application-error-empty-img {
+    max-width: 12em;
+    height: auto;
+}
+.application-error-empty-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0 0 0.5rem 0;
+}
+.application-error-empty-subtitle {
+    font-size: 0.95rem;
+    color: #64748b;
+    margin: 0 0 1.5rem 0;
+}
+
+/* ========================================
+   Application Portal - My Applications Review
+   ======================================== */
+.application-review {
+    background: #fff;
+    width: 100%;
+    max-width: 100%;
+}
+.application-review .container-fluid {
+    width: 100%;
+    max-width: 100%;
+}
+.application-review-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-review-page-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #540137 0%, #7a1a5c 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.35rem;
+}
+.application-review-header-text { flex: 1; }
+.application-review-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a2e;
+    margin: 0 0 0.25rem 0;
+}
+.application-review-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+.application-review-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+}
+.application-review-card {
+    width: 100%;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+.application-review-card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0 0 1rem 0;
+}
+.application-review-status {
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+.application-review-status-pending {
+    background: #fff8e6;
+    border: 1px solid #ffecb3;
+}
+.application-review-status-received {
+    background: #e8f5e9;
+    border: 1px solid #c8e6c9;
+}
+.application-review-status-payment {
+    background: #fff3e0;
+    border: 1px solid #ffe0b2;
+}
+.application-review-table-wrap {
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+.application-review-table {
+    margin: 0;
+}
+.application-review-table thead th {
+    background: #f1f5f9;
+    color: #475569;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+.application-review-table tbody td {
+    padding: 0.75rem 1rem;
+    vertical-align: middle;
+}
+.application-review-withdrawn-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #540137;
+    margin: 2rem 0 1rem 0;
+}
+.application-review-card-withdrawn {
+    opacity: 0.9;
+}
+
+@media (max-width: 767px) {
+    .application-error-header,
+    .application-review-header {
+        flex-direction: column;
+    }
+    .application-error-page-icon,
+    .application-review-page-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   Application Portal - Full Width & Responsive
+   ======================================== */
+.application-portal-content {
+    width: 100%;
+    max-width: 100%;
+}
+
+.application,
+.application-bio-data,
+.application-olevel,
+.application-alevel,
+.application-other-qualifications,
+.application-attachments,
+.application-diploma,
+.application-hec,
+.application-mature,
+.application-degree,
+.application-masters,
+.application-referees,
+.application-concept,
+.application-error-empty,
+.application-review,
+.application-schemes,
+.application-summary,
+.application-submitted,
+[data-title="OPEN FOR APPLICATIONS"] {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Full width for application view containers */
+.application .container-fluid,
+.application-bio-data .container-fluid,
+.application-olevel .container-fluid,
+.application-alevel .container-fluid,
+.application-other-qualifications .container-fluid,
+.application-attachments .container-fluid,
+.application-diploma .container-fluid,
+.application-hec .container-fluid,
+.application-mature .container-fluid,
+.application-degree .container-fluid,
+.application-masters .container-fluid,
+.application-referees .container-fluid,
+.application-concept .container-fluid,
+.application-main-row {
+    max-width: 100%;
+}
+
+.application-main-row {
+    width: 100%;
+}
+
+/* Responsive: content first on mobile, menu stacks */
+@media (max-width: 767.98px) {
+    .application-portal-content {
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+
+    .application .row.g-0.g-md-3,
+    .application-bio-data .row.g-0.g-md-3,
+    .application-olevel .row.g-0.g-md-3,
+    .application-alevel .row.g-0.g-md-3,
+    .application-other-qualifications .row.g-0.g-md-3,
+    .application-attachments .row.g-0.g-md-3,
+    .application-diploma .row.g-0.g-md-3,
+    .application-hec .row.g-0.g-md-3,
+    .application-mature .row.g-0.g-md-3,
+    .application-degree .row.g-0.g-md-3,
+    .application-masters .row.g-0.g-md-3,
+    .application-referees .row.g-0.g-md-3,
+    .application-concept .row.g-0.g-md-3,
+    .application-summary .row.g-0.g-md-3,
+    .application-submitted .row.g-0.g-md-3,
+    .application-main-row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .application [class*="col-"],
+    .application-bio-data [class*="col-"],
+    .application-olevel [class*="col-"],
+    .application-alevel [class*="col-"],
+    .application-other-qualifications [class*="col-"],
+    .application-attachments [class*="col-"],
+    .application-diploma [class*="col-"],
+    .application-hec [class*="col-"],
+    .application-mature [class*="col-"],
+    .application-degree [class*="col-"],
+    .application-masters [class*="col-"],
+    .application-referees [class*="col-"],
+    .application-concept [class*="col-"],
+    .application-summary [class*="col-"],
+    .application-submitted [class*="col-"],
+    .application-main-row [class*="col-"] {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+
+    /* Responsive tables - horizontal scroll */
+    .application-review-table-wrap,
+    .table-responsive,
+    .application-olevel table,
+    .application-alevel table,
+    .application-other-qualifications table {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .application-review-table,
+    .application-olevel table,
+    .application-alevel table {
+        min-width: 400px;
+    }
+
+    /* Form fields full width on mobile */
+    .application-detail-row .col-lg-3,
+    .application-olevel-detail-row .col-lg-3,
+    .application-alevel-detail-row .col-lg-3,
+    .application-hec-detail-row .col-lg-3,
+    .application-diploma-detail-row .col-lg-3,
+    .application-mature-detail-row .col-lg-3,
+    .application-degree-detail-row .col-lg-3,
+    .application-masters-detail-row .col-lg-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    /* Touch-friendly spacing */
+    .application-referees-detail-row,
+    .application-degree-detail-row,
+    .application-masters-detail-row,
+    .application-diploma-detail-row,
+    .application-hec-detail-row,
+    .application-mature-detail-row {
+        padding: 0.75rem;
+    }
+
+    .application .btn,
+    .application-bio-data .btn,
+    .application-olevel .btn,
+    .application-alevel .btn,
+    .application-other-qualifications .btn,
+    .application-attachments .btn,
+    .application-diploma .btn,
+    .application-hec .btn,
+    .application-mature .btn,
+    .application-degree .btn,
+    .application-masters .btn,
+    .application-referees .btn,
+    .application-concept .btn,
+    .application-summary .btn,
+    .application-submitted .btn {
+        min-height: 44px;
+        padding: 0.5rem 1rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .application-portal-content {
+        padding-left: 0.25rem !important;
+        padding-right: 0.25rem !important;
+    }
+
+    .application [class*="col-"],
+    .application-bio-data [class*="col-"],
+    .application-olevel [class*="col-"],
+    .application-alevel [class*="col-"],
+    .application-other-qualifications [class*="col-"],
+    .application-attachments [class*="col-"],
+    .application-diploma [class*="col-"],
+    .application-hec [class*="col-"],
+    .application-mature [class*="col-"],
+    .application-degree [class*="col-"],
+    .application-masters [class*="col-"],
+    .application-referees [class*="col-"],
+    .application-concept [class*="col-"],
+    .application-summary [class*="col-"],
+    .application-submitted [class*="col-"],
+    .application-main-row [class*="col-"] {
+        padding-left: 0.25rem;
+        padding-right: 0.25rem;
+    }
+}
